@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.6 on win32)" generated="2026-07-24T19:57:46.546163" rpa="false" schemaversion="5">
+<suite id="s1" name="Home" source="C:\portfolio-testing\robot\home.robot">
+<test id="s1-t1" name="Verify Portfolio Home Page" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-07-24T19:57:47.534929" level="INFO">Opening browser 'Chrome' to base url 'http://127.0.0.1:8080/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-07-24T19:57:47.534457" elapsed="82.922876"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-07-24T19:59:10.458655" elapsed="0.084184"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-07-24T19:59:10.568351" level="INFO">Page title is 'Swera Zahid | Software Quality Assurance Intern'.</msg>
+<arg>Swera Zahid | Software Quality Assurance Intern</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-07-24T19:59:10.547930" elapsed="0.021255"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-07-24T19:59:10.633068" level="INFO">Current page contains text 'Hire Me'.</msg>
+<arg>Hire Me</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-07-24T19:59:10.570136" elapsed="0.063145"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-07-24T19:59:10.634189" elapsed="3.392531"/>
+</kw>
+<status status="PASS" start="2026-07-24T19:57:47.532493" elapsed="86.495465"/>
+</test>
+<status status="PASS" start="2026-07-24T19:57:46.550902" elapsed="87.478733"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Home" id="s1" pass="1" fail="0" skip="0">Home</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
